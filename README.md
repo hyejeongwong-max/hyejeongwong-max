@@ -1,4 +1,7 @@
-<a id="top"></a>
+<div align="center">
+  <img src="./assets/readme/hero-hyejeong-os-light.svg" width="100%" alt="Hyejeong OS — AI 产品经理终端启动动画">
+  <p><sub>Click the terminal to launch my profile</sub></p>
+</div>
 
 # Hi, I'm Hyejeong 👋
 
